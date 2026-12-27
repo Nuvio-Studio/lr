@@ -1,0 +1,44 @@
+:root{color-scheme:dark;--sky:#10182f;--light:#fff6e8;--peach:#ffc0a1;--blue:#c7d2ec;--line:#38415a}
+*{box-sizing:border-box}
+body{margin:0;color:var(--light);background:var(--sky);font:1.06rem/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+a{color:var(--peach);text-underline-offset:.23em}
+a:hover{color:white}a:focus-visible,summary:focus-visible{outline:3px solid var(--peach);outline-offset:6px}
+header,footer{max-width:74rem;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.6rem clamp(1rem,5vw,3rem);font-size:.94rem}
+nav{display:flex;gap:clamp(1rem,3vw,2.2rem);font-weight:520}header a,footer a{color:var(--light);text-decoration:none}
+nav a:is(:hover,[aria-current]){color:var(--peach);text-decoration:underline}
+.logo{font:italic bold 1.4rem Georgia,serif;letter-spacing:-.045em;white-space:nowrap;display:flex;align-items:center;gap:.52rem}
+.logo::before{content:"";width:1.46rem;height:1.05rem;background:var(--peach);clip-path:polygon(0 50%,50% 0,50% 47%,100% 0,100% 100%,50% 53%,50% 100%)}
+footer{border-top:1px solid var(--line);color:var(--blue);margin-top:4rem;flex-wrap:wrap}
+.cinema{position:relative;max-width:76rem;margin:0 auto;isolation:isolate;container-type:inline-size}
+.cinema>img{display:block;width:100%;mask-image:linear-gradient(transparent,#000 8%,#000 82%,transparent)}
+.screen{position:absolute;left:27%;width:42%;top:15%;height:40%;display:flex;align-items:center;justify-content:center;flex-direction:column;color:#1b2441;text-align:center}
+.screen h1{font:italic bold 7.5cqw/.92 Georgia,serif;letter-spacing:-.073em;margin:.6cqw 0 0}
+.screen span{font-size:1.15cqw;font-weight:700;letter-spacing:.22em;text-transform:uppercase}
+.screen i{color:#9e4451;font:normal 2.4cqw/1 Georgia,serif}
+.intro{margin:clamp(-3.5rem,-3vw,-.5rem) auto 3.4rem;position:relative;text-align:center;max-width:46rem;padding:0 1.25rem}
+h1,h2,h3{font-family:Georgia,serif;font-weight:500;letter-spacing:-.035em;line-height:1.12;text-wrap:balance}
+h1{font-size:clamp(2.65rem,6vw,4.9rem);margin:0 0 1.2rem}
+h2{font-size:clamp(1.65rem,4vw,2.7rem);margin:1.5rem 0 .85rem}
+p{color:var(--blue);margin:.8rem 0 1.3rem}
+.tag{display:inline-block;color:var(--peach);font-weight:650;font-size:.89rem;letter-spacing:.105em;text-transform:uppercase}
+.intro p{font-size:clamp(1.06rem,2vw,1.24rem)}
+.meet{margin:0 auto;max-width:62rem;padding:3rem 1.5rem;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:4rem}
+.photos{display:flex;align-items:center;padding:1rem 0 2rem}
+figure{margin:0;width:54%;flex:none;background:#fff7ec;padding:.55rem;box-shadow:0 6px 21px #080e22b0;transform:rotate(-7deg)}
+figure+figure{margin-left:-8%;transform:translateY(1.75rem) rotate(6deg)}
+figure img{width:100%;height:auto;display:block}
+figcaption{font:italic 1.42rem/1.8 Georgia,serif;text-align:center;color:#202a44}
+.contact{color:#182039;background:var(--peach);padding:.72rem 1.3rem;border-radius:2rem;text-decoration:none;display:inline-block;font-weight:650;margin:.25rem 0}
+.contact:hover{color:var(--sky);background:var(--light)}
+.copy{max-width:46rem;padding:2.9rem 1.35rem 1.25rem;margin:auto;overflow-wrap:anywhere}
+.copy h2{font-size:1.69rem;margin-top:2.25rem}
+.copy img{width:100%;height:auto;display:block;border-radius:.45rem}
+.copy .tag{margin-bottom:.8rem}
+details{padding:1.1rem .1rem;border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:600}
+details p{margin-bottom:.3rem}
+strong{color:var(--light)}
+@media(max-width:740px){.meet{grid-template-columns:1fr;gap:1.5rem;max-width:29rem;padding-top:0}.cinema{overflow:hidden}.cinema>img{width:142%;margin-left:-18%}.screen{left:20.34%;width:59.64%}.screen h1{font-size:10.7cqw}.screen span{display:none}.screen i{font-size:4.1cqw}.intro{margin-bottom:2.3rem}.intro h2{margin-top:1rem}footer{margin-top:2rem}.copy{padding-top:1.75rem}.logo{font-size:1.18rem}.logo:before{width:1.16rem;height:.88rem}header{font-size:.9rem;flex-wrap:wrap;padding-top:1.2rem;padding-bottom:1.2rem}}
+
+header,nav{flex-wrap:wrap}
+@media(max-width:410px){header{gap:.75rem}header nav{gap:1rem}.copy{padding-inline:1rem}}
